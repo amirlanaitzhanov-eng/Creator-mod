@@ -1,0 +1,10 @@
+{
+  "horror_ambience": {
+    "sounds": [
+      {
+        "name": "creatorhorror:horror_ambience",
+        "stream": true
+      }
+    ]
+  }
+}

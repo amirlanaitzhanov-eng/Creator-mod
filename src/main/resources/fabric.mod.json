@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "creatorhorror",
+  "version": "${version}",
+  "name": "Creator Horror",
+  "description": "A red spider-like horror creature with idle, chase and jumpscare stages.",
+  "authors": ["CreatorHorror"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.creatorhorror.CreatorHorror"],
+    "client": ["com.creatorhorror.client.CreatorHorrorClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
